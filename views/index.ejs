@@ -1,0 +1,61 @@
+<!-- views/index.ejs -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Style Loft</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <style>
+    .about {
+      max-width: 800px;
+      margin: 30px auto;
+      text-align: center;
+      font-size: 18px;
+      color: #444;
+    }
+
+    .show-btn-container {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #c2185b;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <img src="/images/mainpage.jpg" alt="The Style Loft" class="hero-image" />
+    <h1 class="brand-title">The Style Loft</h1>
+  </div>
+
+  <!-- About Us Section -->
+  <div class="about">
+    <h2>About Us</h2>
+    <p>
+      Welcome to The Style Loft – your go-to destination for trendy fashion and timeless style.
+      We offer a curated selection of high-quality clothing and accessories at affordable prices.
+      Whether you're dressing for a casual day out or a special occasion, we’ve got something stylish for you!
+    </p>
+  </div>
+
+  <!-- View Products Button -->
+  <div class="show-btn-container">
+    <a href="/products"><button>View Products</button></a>
+  </div>
+
+</body>
+</html>
