@@ -1,0 +1,14 @@
+# Ignore everything
+*
+
+# But not these files/folders
+!public/
+!views/
+!models/
+!css/
+!scripts/
+!server.js
+!run.js
+
+# Ignore node_modules
+node_modules/
